@@ -98,5 +98,5 @@ Built to learn production backend patterns — specifically Docker + PostgreSQL 
 ## Related Projects
 
 - **[Training Portal — Punjab Insurance](https://github.com/AbhayParasharhere/Training_Portal_PI)** — Next.js + Django REST Framework, JWT auth, AWS EC2 backend
-- **[PowerCompass Pro](https://github.com/AbhayParasharhere/powercompass-case-study)** — full-stack SaaS CRM (Next.js + Supabase), sole developer, 95% satisfaction
+- **[PowerCompass Pro](https://github.com/AbhayParasharhere/powercompass-case-study)**: multi-tenant CRM (Next.js + Supabase), in beta with real users
 - **[DjangoStudyBuddy](https://github.com/AbhayParasharhere/DjangoStudyBuddy)** — Django full-stack app, ORM, auth, template engine
